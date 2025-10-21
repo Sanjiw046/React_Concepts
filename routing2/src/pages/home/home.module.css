@@ -1,0 +1,77 @@
+.section{
+    display: flex;
+   
+}
+.fronthome{
+    display: flex;
+    height: 75vh;
+    width: 100%;
+    background-image: url('BackgroundWave.png');
+    background-position: center;
+    justify-content: center;
+    align-items: center;
+    background-size: cover;
+}
+.fronthomefirst{
+    display: flex;
+    /* border: 1px solid black; */
+    height: 100%;
+    width: 90%;
+    justify-content: center;
+    align-items: center;
+}
+.firsthalf{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+    padding: 20px;
+    overflow: auto;
+    box-sizing: border-box;
+    word-wrap: break-word;    
+    overflow-wrap: break-word; 
+    text-align: center; 
+    
+}
+
+.homeText{
+    font-size: 50px;
+    padding-bottom: 20px;
+}
+.firsthalf p{
+    font-size: 18px;
+}
+.firsthalf h3{
+    background: linear-gradient(to right, orange, orangered);
+    -webkit-background-clip: text; 
+    -webkit-text-fill-color: transparent;
+}
+
+.firsthalf button{
+    padding: 10px 25px;
+    position: absolute;
+    bottom: 100px;
+    left: 100px;
+    background: linear-gradient(to right, orange,  orangered);
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    color: white;
+    font-size: 15px;
+}
+.secondhalf{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+    /* padding: 10px; */
+    box-sizing: border-box;
+}
+
+.secondhalf img{
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+

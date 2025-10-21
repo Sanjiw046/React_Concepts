@@ -1,0 +1,110 @@
+// all the function, methods property wich are use to modify the virtual dom
+// those method are present in 'react-dom'.
+
+// 'react' holds the hooks and some predefind code
+
+// 'createRoot is use to bind the react component with html component.
+
+// // render method is use to render the jsx code 
+
+// convention of the component name
+// its name should be in pascle case (App.jsx)
+
+it should not start with the number or any other special char
+and in between the component we cant use space 
+
+there are two tpes of componet 
+1. class base componet and 
+2. function based component
+
+// syntax of class based component
+
+import React,{Component} from "react";
+
+export default class App extends Component{
+    render(){
+        return (
+            <div> Hello</div>
+        )
+    }
+}
+
+// syntax of Main.jsx
+
+import {createRoot} from 'react-dom/client';
+import App from './App';
+
+createRoot(document.getElementById('root')).render(
+    <>
+      <App/>
+    </>
+)
+
+//constructor its is use for class componet
+constructor(){
+    super();
+}
+
+// in a class when object will created then constructor is a block of code which will execute first then render will execute
+// constructor will ececute only ones for an object
+// super() is the first statement that will elecute and it is madatory
+
+
+//class base component has some inbuilt feature,
+// contest
+// props
+// refs
+
+console.log(<h1>hii</h1>);  // when we do this before return and after render we will got the react element which have 
+
+{$$typeof: Symbol(react.transitional.element), type: 'h1', key: null, props: {…}, _owner: FiberNode, …}
+$$typeof : Symbol(react.transitional.element)
+key : null
+props : {children: 'hii'}
+type : "h1"
+
+
+// syntax of function based componet
+
+const App = ()=>{
+    return(
+        <div>
+            hello
+        </div>
+    )
+}
+export default App;
+
+
+
+jsx Rule:
+1. we cannot pass multiple react element we have to wrap all the multiple elements inside 
+  a root element.
+
+2. react element should be in lower case
+3. all the element should be closed
+
+  return (
+    <div> Hello</div>
+    <div> hii</div>
+    <H1>hiiii</H1>
+ )
+
+    above gives error
+    return (
+        <section>
+            <div> Hello</div>
+            <div> hii</div>
+            <h1>hiii</h1>
+        </section>
+    )
+
+
+Fragments: it is used to avoid extra unwanted node 
+            Fragments in React are user to group multiple elements wiehout adding extra nodes to dom.
+            
+            <React.Fragment></React.Fragment> or <></>
+
+            if there are lakh o child inside the elements so that it will not take time to load
+            we can use Fragment to wrap the elements so that it will not take time to load;
+
